@@ -1,0 +1,4 @@
+2026/03/26-19:51:06.601 1ac5 Creating DB /home/ubuntu/Documents/Escuela/pt-core-py/init/session_x/Default/shared_proto_db since it was missing.
+2026/03/26-19:51:06.616 1ac5 Reusing MANIFEST /home/ubuntu/Documents/Escuela/pt-core-py/init/session_x/Default/shared_proto_db/MANIFEST-000001
+2026/03/26-19:51:06.616 1ac5 Recovering log #3
+2026/03/26-19:51:06.617 1ac5 Reusing old log /home/ubuntu/Documents/Escuela/pt-core-py/init/session_x/Default/shared_proto_db/000003.log 

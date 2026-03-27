@@ -1,0 +1,40 @@
+from playwright.sync_api import sync_playwright
+import time
+from urllib.parse import quote
+
+def scrape_tweets(query, max_tweets=10):
+    tweets = []
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch_persistent_context(
+            user_data_dir="./sesion_guardada",
+            headless=False
+        )
+        page = browser.new_page()
+
+        # URL codificada
+        encoded_query = quote(query)
+        url = f"https://twitter.com/search?q={encoded_query}&src=typed_query&f=live"
+        page.goto(url)
+        page.wait_for_selector("article div[lang]", timeout=15000)
+
+        tweet_selector = "article div[lang]"
+        while len(tweets) < max_tweets:
+            elements = page.query_selector_all(tweet_selector)
+            for e in elements:
+                text = e.inner_text()
+                if text not in tweets:
+                    tweets.append(text)
+                if len(tweets) >= max_tweets:
+                    break
+            page.mouse.wheel(0, 3000)
+            time.sleep(2)
+
+        browser.close()
+        return tweets
+
+if __name__ == "__main__":
+    resultados = scrape_tweets("AMLO", 15)
+    for t in resultados:
+        print("-" * 50)
+        print(t)

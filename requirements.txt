@@ -1,0 +1,37 @@
+# Jupyter y entorno interactivo
+notebook
+ipykernel
+ipywidgets
+jupyterlab
+
+
+# PyTorch con soporte CPU
+torch
+torchaudio
+torchvision
+
+# Transformers y NLP
+transformers
+datasets
+tokenizers
+sentencepiece
+safetensors
+
+# Utilidades necesarias
+tqdm
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+requests
+
+# Herramientas de actualización y depuración
+pip-tools
+
+# Herramientas de scraping y web scraping
+playwright
+
+
+#Limpieza y manejo de datos
+nltk

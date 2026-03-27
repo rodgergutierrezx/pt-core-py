@@ -1,0 +1,4 @@
+2026/03/26-19:51:07.552 1ac5 Creating DB /home/ubuntu/Documents/Escuela/pt-core-py/init/session_x/Default/IndexedDB/https_x.com_0.indexeddb.leveldb since it was missing.
+2026/03/26-19:51:07.561 1ac5 Reusing MANIFEST /home/ubuntu/Documents/Escuela/pt-core-py/init/session_x/Default/IndexedDB/https_x.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/26-19:51:07.561 1ac5 Recovering log #3
+2026/03/26-19:51:07.562 1ac5 Reusing old log /home/ubuntu/Documents/Escuela/pt-core-py/init/session_x/Default/IndexedDB/https_x.com_0.indexeddb.leveldb/000003.log 
